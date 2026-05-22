@@ -1,0 +1,27 @@
+# LTspice generated files
+*.raw
+*.log
+*.op.raw
+*.net
+*.plt
+
+# Large/generated FFT exports
+data/FFT/
+FFT/
+*.fft
+
+# Python/Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Office temporary files
+~$*.docx
